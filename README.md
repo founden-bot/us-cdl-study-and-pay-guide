@@ -1,0 +1,40 @@
+# US CDL Study Guide & Posted Pay Benchmarks (2026/2027)
+
+Free, open-access Commercial Driver's License (CDL) study checklists (English & Spanish) and live US CDL posted hourly pay benchmarks maintained by [CDLJobs.Now](https://cdljobs.now).
+
+- **Live printable study cheat sheet (EN):** https://cdljobs.now/cdl-study-guide
+- **Guia imprimible en espanol (ES):** https://cdljobs.now/es/guia-estudio-cdl
+- **Free interactive CDL practice tests (no sign-up):** https://cdljobs.now/cdl-practice-test
+- **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
+- **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
+- **Live US CDL posted pay dataset (JSON & CSV):** https://cdljobs.now/pay
+- **Veteran CDL jobs & FMCSA 49 CFR 383.77 military waiver:** https://cdljobs.now/veteran-cdl-jobs
+- **Hotshot CDL jobs & owner-operator startup stack:** https://cdljobs.now/hotshot-cdl-jobs
+
+---
+
+## Live US CDL Posted Hourly Pay Snapshot (2026-12-23)
+
+Compiled from open US CDL job postings on [cdljobs.now/pay](https://cdljobs.now/pay) that state an hourly rate (at least 3 carriers per route type; pay stated only by mile, week or year is excluded from hourly bands).
+
+| Route Type | Median Posted Pay | Typical Band (25th-90th pct) | Open Jobs | Employers Posting Hourly |
+| --- | --- | --- | --- | --- |
+| OTR / Long Haul | $35/hr | $30-$45/hr | 1,330 | 12 |
+| Regional | $30/hr | $30-$40/hr | 1,936 | 8 |
+| Local / Home Daily | $30/hr | $25-$35/hr | 4,276 | 67 |
+| Class B (Straight Truck, Bus, Delivery) | $25/hr | $25-$35/hr | 2,185 | 37 |
+| Paid CDL Training & No Experience | $25/hr | $25-$30/hr | 520 | 18 |
+
+Full machine-readable snapshot: [`data/cdl-pay-snapshot.json`](./data/cdl-pay-snapshot.json) (licensed CC-BY-4.0; live feed at `https://cdljobs.now/pay.json` and `https://cdljobs.now/pay.csv`).
+
+---
+
+## Included Free Study Resources
+
+1. [`en/cdl-pre-trip-air-brakes-cheat-sheet.md`](./en/cdl-pre-trip-air-brakes-cheat-sheet.md): Complete Class A & Class B Pre-Trip Inspection walkthrough, mandatory 6-Step L-A-B Air Brakes In-Cab Test, FMCSA critical PSI/tread/clearance numbers, and HazMat/Tanker/Doubles endorsement quick rules.
+2. [`es/guia-estudio-cdl-inspeccion-frenos-aire.md`](./es/guia-estudio-cdl-inspeccion-frenos-aire.md): Complete US Spanish Class A & B Pre-Trip Inspection & 6-Step Air Brakes test guide (`cdljobs.now/es/guia-estudio-cdl`).
+3. [`data/cdl-pay-snapshot.json`](./data/cdl-pay-snapshot.json): Dated CC-BY-4.0 snapshot of live US CDL posted hourly pay by route type.
+
+## License
+
+- Pay dataset and study summaries are published under **CC-BY-4.0** with attribution to [CDLJobs.Now](https://cdljobs.now).
