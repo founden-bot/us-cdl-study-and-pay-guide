@@ -1,0 +1,76 @@
+{
+  "name": "CDL driver pay by kind of driving",
+  "description": "The median and typical hourly pay carriers post for each kind of CDL driving work (typical: from the 25th percentile of posted hourly pay (taking the middle of each posted range) up to the 90th percentile of posted maximums), from the jobs open on CDLJobs.Now whose postings state an hourly rate. A kind of driving is listed only once at least 3 carriers post an hourly rate for it; pay stated by the mile, week or year is not counted.",
+  "source": "https://cdljobs.now/pay",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "measurement_technique": "Worked out from the hourly rates in carriers' and fleets' own job postings, checked several times a day",
+  "updated": "2026-12-23T23:08:22.238423+00:00",
+  "temporal_coverage": "2026-12-23",
+  "pay_by_work_type": [
+    {
+      "slug": "otr",
+      "label": "OTR / Long Haul",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 35,
+      "typical_low": 30,
+      "typical_high": 45,
+      "rate_samples": 40,
+      "platforms": 12,
+      "open_total": 1330,
+      "unpriced": 1232
+    },
+    {
+      "slug": "regional",
+      "label": "Regional",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 30,
+      "typical_high": 40,
+      "rate_samples": 36,
+      "platforms": 8,
+      "open_total": 1936,
+      "unpriced": 1892
+    },
+    {
+      "slug": "local",
+      "label": "Local / Home Daily",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 30,
+      "typical_low": 25,
+      "typical_high": 35,
+      "rate_samples": 1148,
+      "platforms": 67,
+      "open_total": 4276,
+      "unpriced": 2507
+    },
+    {
+      "slug": "class-b",
+      "label": "Class B (Straight Truck, Bus, Delivery)",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 25,
+      "typical_high": 35,
+      "rate_samples": 1021,
+      "platforms": 37,
+      "open_total": 2185,
+      "unpriced": 849
+    },
+    {
+      "slug": "cdl-training",
+      "label": "Paid CDL Training & No Experience",
+      "currency": "USD",
+      "unit": "per hour",
+      "median": 25,
+      "typical_low": 25,
+      "typical_high": 30,
+      "rate_samples": 164,
+      "platforms": 18,
+      "open_total": 520,
+      "unpriced": 254
+    }
+  ]
+}
