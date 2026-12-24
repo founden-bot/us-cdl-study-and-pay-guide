@@ -52,7 +52,11 @@ Full machine-readable snapshot: [`data/cdl-pay-snapshot.json`](./data/cdl-pay-sn
 - Live daily-verified carrier directory and open jobs: https://cdljobs.now/second-chance-trucking-companies
 - Open SAP-friendly CDL jobs: https://cdljobs.now/sap-friendly-cdl-jobs
 
-## Free Mobile Apps & Weekly Driver Audio Briefings
+## Free Mobile Apps & Hands-Free CDL Audio Practice Tests
+
+- **Hands-Free English & Spanish CDL Audio Practice Tests (40 FMCSA questions with 3.5s answer pauses):** [audio-practice-tests/README.md](audio-practice-tests/README.md)
+- **Pocket Casts:** English https://pca.st/ues1a2oo | Spanish https://pca.st/8fupzre5
+- **Mobile Store Apps:** Apple App Store https://apps.apple.com/us/app/cdl-jobs-practice-test/id6850555521 | Google Play https://play.google.com/store/apps/details?id=now.cdljobs.app
 
 - Free iPhone & Android CDL Practice Test & Truck Jobs Apps (165 FMCSA questions, zero paywall): https://cdljobs.now/apps
 - CDLJobs.Now Weekly Podcast (English RSS): https://cdljobs.now/podcast (RSS: https://cdljobs.now/podcast.xml)
