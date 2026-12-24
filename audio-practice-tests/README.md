@@ -11,18 +11,18 @@ Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and we
   - Pocket Casts: https://pca.st/ues1a2oo
   - Deezer: https://deezer.com/show/1003925601
 - **Spanish Show (CDLJobs.Now Semanal, 2 episodes):**
-  - Web player & transcripts (en espanol): https://cdljobs.now/es/podcast
+  - Web player & transcripts (en español): https://cdljobs.now/es/podcast
   - Open RSS 2.0 feed: https://cdljobs.now/es/podcast.xml
   - Spotify: https://open.spotify.com/show/1ZjeExPNsU2gQSxvvhw2wa
   - Pocket Casts: https://pca.st/8fupzre5
   - Deezer: https://deezer.com/show/1003925671
 
-## Audio Practice Test Episodes (10 FMCSA Questions Each, With Answer Pauses)
+## Audio Practice Test Episodes (10 CDL Manual Questions Each, With Answer Pauses)
 
-1. **CDL General Knowledge Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep04-cdl-general-knowledge-audio-drill
-2. **CDL Air Brakes & Combination Vehicles Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep05-cdl-air-brakes-combination-audio-drill
-3. **CDL HazMat & Tanker Endorsement Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep06-cdl-hazmat-tanker-audio-drill
-4. **Examen Escrito CDL en Espanol (10 Preguntas FMCSA con Respuestas):** https://cdljobs.now/es/podcast#ep02-es-examen-practica-cdl-audio
+1. **CDL General Knowledge Audio Practice Test (10 CDL Manual Questions):** https://cdljobs.now/podcast#ep04-cdl-general-knowledge-audio-drill
+2. **CDL Air Brakes & Combination Vehicles Audio Practice Test (10 CDL Manual Questions):** https://cdljobs.now/podcast#ep05-cdl-air-brakes-combination-audio-drill
+3. **CDL HazMat & Tanker Endorsement Audio Practice Test (10 CDL Manual Questions):** https://cdljobs.now/podcast#ep06-cdl-hazmat-tanker-audio-drill
+4. **Examen Escrito CDL en Español (10 Preguntas del Manual CDL con Respuestas):** https://cdljobs.now/es/podcast#ep02-es-examen-practica-cdl-audio
 
 ## Free Mobile Apps & Interactive Web Tests (165 FMCSA Questions)
 
@@ -35,7 +35,7 @@ Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and we
 License: CC-BY-4.0 (attribution to [CDLJobs.Now](https://cdljobs.now)).
 
 ## Watch & Listen 1080p Video Practice Drills (Synced On-Screen Questions + 3-Second Countdown)
-- **CDL General Knowledge Video Drill (10 FMCSA Questions, 4:38):** https://cdljobs.now/cdl-practice-test/general-knowledge#video-drill
-- **CDL Air Brakes & Combination Vehicles Video Drill (10 FMCSA Questions, 4:48):** https://cdljobs.now/cdl-practice-test/air-brakes#video-drill
-- **CDL HazMat & Tanker Endorsement Video Drill (10 FMCSA Questions, 4:43):** https://cdljobs.now/cdl-practice-test/hazmat#video-drill
-- **Examen Escrito CDL en Espanol en Video (10 Preguntas FMCSA, 5:44):** https://cdljobs.now/es/examen-practica-cdl#video-drill
+- **CDL General Knowledge Video Drill (10 CDL Manual Questions, 5:05):** https://cdljobs.now/cdl-practice-test/general-knowledge#video-drill
+- **CDL Air Brakes & Combination Vehicles Video Drill (10 CDL Manual Questions, 5:11):** https://cdljobs.now/cdl-practice-test/air-brakes#video-drill
+- **CDL HazMat & Tanker Endorsement Video Drill (10 CDL Manual Questions, 5:11):** https://cdljobs.now/cdl-practice-test/hazmat#video-drill
+- **Examen Escrito CDL en Español en Video (10 Preguntas del Manual CDL, 5:52):** https://cdljobs.now/es/examen-practica-cdl#video-drill
