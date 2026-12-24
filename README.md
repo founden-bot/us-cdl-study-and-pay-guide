@@ -38,3 +38,9 @@ Full machine-readable snapshot: [`data/cdl-pay-snapshot.json`](./data/cdl-pay-sn
 ## License
 
 - Pay dataset and study summaries are published under **CC-BY-4.0** with attribution to [CDLJobs.Now](https://cdljobs.now).
+
+## Additional Free Driver Tools & Guides (Live on CDLJobs.Now)
+- [Owner-Operator Cost Per Mile & Net Profit Calculator](https://cdljobs.now/calculators/owner-operator-profit-calculator): model break-even CPM, deadhead drag, fuel MPG, fixed monthly bills, maintenance reserve, and factoring fees for dry van, flatbed, reefer, and hotshot rigs.
+- [Best CDL Driver Recruiters & Direct Carrier Desks (2026)](https://cdljobs.now/best-cdl-recruiters): side-by-side comparison of free US CDL recruiting agencies and direct Class A carrier desks.
+- [CDL Courses, Factoring & Owner-Operator Tool Reviews](https://cdljobs.now/reviews): published pricing, promo codes, and federal compliance notes across 29 US trucking services.
+- [CDL Driver & Creator Referral Program](https://cdljobs.now/referral-program): personal referral links with 400-day attribution for drivers, CDL instructors, and trucking creators.
