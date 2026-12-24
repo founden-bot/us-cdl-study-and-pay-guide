@@ -1,6 +1,6 @@
 # Free Hands-Free CDL Audio Practice Tests (English & Spanish, 2026/2027)
 
-Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and weekly posted-pay briefings produced by [CDLJobs.Now](https://cdljobs.now) (O-mega Enterprise, Inc.). Every question comes from the FMCSA model CDL manual with a 3.5-second pause to answer out loud before the right answer and rule explanation.
+Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and weekly posted-pay briefings produced by [CDLJobs.Now](https://cdljobs.now) (O-mega Enterprise, Inc.). Every question is written from the FMCSA model CDL manual with a 3.5-second pause to answer out loud before the right answer and rule explanation. Narrated with a synthetic voice (Narración con voz sintética).
 
 ## Listen & Subscribe Free (No Account Required)
 
@@ -27,7 +27,7 @@ Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and we
 ## Free Mobile Apps & Interactive Web Tests (165 FMCSA Questions)
 
 - **Free Web Practice Tests (all 6 FMCSA sections, 80% federal pass mark):** https://cdljobs.now/cdl-practice-test
-- **Examen de Practica CDL Gratis en Espanol (30 preguntas):** https://cdljobs.now/es/examen-practica-cdl
+- **Examen de Práctica CDL Gratis en Español (30 preguntas):** https://cdljobs.now/es/examen-practica-cdl
 - **Free iPhone App (works offline with no signal):** https://apps.apple.com/us/app/cdl-jobs-practice-test/id6850555521
 - **Free Android App (Google Play):** https://play.google.com/store/apps/details?id=now.cdljobs.app
 - **Apps Hub:** https://cdljobs.now/apps
@@ -37,5 +37,5 @@ License: CC-BY-4.0 (attribution to [CDLJobs.Now](https://cdljobs.now)).
 ## Watch & Listen 1080p Video Practice Drills (Synced On-Screen Questions + 3-Second Countdown)
 - **CDL General Knowledge Video Drill (10 CDL Manual Questions, 5:05):** https://cdljobs.now/cdl-practice-test/general-knowledge#video-drill
 - **CDL Air Brakes & Combination Vehicles Video Drill (10 CDL Manual Questions, 5:11):** https://cdljobs.now/cdl-practice-test/air-brakes#video-drill
-- **CDL HazMat & Tanker Endorsement Video Drill (10 CDL Manual Questions, 5:11):** https://cdljobs.now/cdl-practice-test/hazmat#video-drill
-- **Examen Escrito CDL en Español en Video (10 Preguntas del Manual CDL, 5:52):** https://cdljobs.now/es/examen-practica-cdl#video-drill
+- **CDL HazMat & Tanker Endorsement Video Drill (10 CDL Manual Questions, 5:10):** https://cdljobs.now/cdl-practice-test/hazmat#video-drill
+- **Examen Escrito CDL en Español en Video (10 Preguntas del Manual CDL, 5:57):** https://cdljobs.now/es/examen-practica-cdl#video-drill
