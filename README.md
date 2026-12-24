@@ -44,3 +44,16 @@ Full machine-readable snapshot: [`data/cdl-pay-snapshot.json`](./data/cdl-pay-sn
 - [Best CDL Driver Recruiters & Direct Carrier Desks (2026)](https://cdljobs.now/best-cdl-recruiters): side-by-side comparison of free US CDL recruiting agencies and direct Class A carrier desks.
 - [CDL Courses, Factoring & Owner-Operator Tool Reviews](https://cdljobs.now/reviews): published pricing, promo codes, and federal compliance notes across 29 US trucking services.
 - [CDL Driver & Creator Referral Program](https://cdljobs.now/referral-program): personal referral links with 400-day attribution for drivers, CDL instructors, and trucking creators.
+
+
+## Second-Chance, DUI, Felony & SAP-Friendly Carrier Hiring Rules (71 Carriers)
+
+- Structured CSV & JSON dataset of 71 US motor carriers and 123 verbatim published policy statements: [second-chance-carrier-rules/README.md](second-chance-carrier-rules/README.md)
+- Live daily-verified carrier directory and open jobs: https://cdljobs.now/second-chance-trucking-companies
+- Open SAP-friendly CDL jobs: https://cdljobs.now/sap-friendly-cdl-jobs
+
+## Free Mobile Apps & Weekly Driver Audio Briefings
+
+- Free iPhone & Android CDL Practice Test & Truck Jobs Apps (165 FMCSA questions, zero paywall): https://cdljobs.now/apps
+- CDLJobs.Now Weekly Podcast (English RSS): https://cdljobs.now/podcast (RSS: https://cdljobs.now/podcast.xml)
+- CDLJobs.Now Semanal Podcast (Spanish RSS): https://cdljobs.now/es/podcast (RSS: https://cdljobs.now/es/podcast.xml)
