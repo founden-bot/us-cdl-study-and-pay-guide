@@ -7,10 +7,12 @@ Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and we
 - **English Show (CDLJobs.Now Weekly, 6 episodes):**
   - Web player & full transcripts: https://cdljobs.now/podcast
   - Open RSS 2.0 feed: https://cdljobs.now/podcast.xml
+  - Spotify: https://open.spotify.com/show/5rmWT7k1NaR0F4dcHtP7CR
   - Pocket Casts: https://pca.st/ues1a2oo
 - **Spanish Show (CDLJobs.Now Semanal, 2 episodes):**
   - Web player & transcripts (en espanol): https://cdljobs.now/es/podcast
   - Open RSS 2.0 feed: https://cdljobs.now/es/podcast.xml
+  - Spotify: https://open.spotify.com/show/1ZjeExPNsU2gQSxvvhw2wa
   - Pocket Casts: https://pca.st/8fupzre5
 
 ## Audio Practice Test Episodes (10 FMCSA Questions Each, With Answer Pauses)
