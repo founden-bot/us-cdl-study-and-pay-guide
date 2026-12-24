@@ -1,0 +1,31 @@
+# Free Hands-Free CDL Audio Practice Tests (English & Spanish, 2026/2027)
+
+Spoken FMCSA Commercial Driver License (CDL) written-exam practice drills and weekly posted-pay briefings produced by [CDLJobs.Now](https://cdljobs.now) (O-mega Enterprise, Inc.). Every question comes from the FMCSA model CDL manual with a 3.5-second pause to answer out loud before the right answer and rule explanation.
+
+## Listen & Subscribe Free (No Account Required)
+
+- **English Show (CDLJobs.Now Weekly, 6 episodes):**
+  - Web player & full transcripts: https://cdljobs.now/podcast
+  - Open RSS 2.0 feed: https://cdljobs.now/podcast.xml
+  - Pocket Casts: https://pca.st/ues1a2oo
+- **Spanish Show (CDLJobs.Now Semanal, 2 episodes):**
+  - Web player & transcripts (en espanol): https://cdljobs.now/es/podcast
+  - Open RSS 2.0 feed: https://cdljobs.now/es/podcast.xml
+  - Pocket Casts: https://pca.st/8fupzre5
+
+## Audio Practice Test Episodes (10 FMCSA Questions Each, With Answer Pauses)
+
+1. **CDL General Knowledge Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep04-cdl-general-knowledge-audio-drill
+2. **CDL Air Brakes & Combination Vehicles Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep05-cdl-air-brakes-combination-audio-drill
+3. **CDL HazMat & Tanker Endorsement Audio Practice Test (10 FMCSA Questions):** https://cdljobs.now/podcast#ep06-cdl-hazmat-tanker-audio-drill
+4. **Examen Escrito CDL en Espanol (10 Preguntas FMCSA con Respuestas):** https://cdljobs.now/es/podcast#ep02-es-examen-practica-cdl-audio
+
+## Free Mobile Apps & Interactive Web Tests (165 FMCSA Questions)
+
+- **Free Web Practice Tests (all 6 FMCSA sections, 80% federal pass mark):** https://cdljobs.now/cdl-practice-test
+- **Examen de Practica CDL Gratis en Espanol (30 preguntas):** https://cdljobs.now/es/examen-practica-cdl
+- **Free iPhone App (works offline with no signal):** https://apps.apple.com/us/app/cdl-jobs-practice-test/id6850555521
+- **Free Android App (Google Play):** https://play.google.com/store/apps/details?id=now.cdljobs.app
+- **Apps Hub:** https://cdljobs.now/apps
+
+License: CC-BY-4.0 (attribution to [CDLJobs.Now](https://cdljobs.now)).
