@@ -1,0 +1,303 @@
+{
+  "quarter": "Q4 2026",
+  "effective": "Oct 1 to Dec 31, 2026",
+  "filing_due": "February 1, 2027",
+  "source": "IFTA, Inc. Final 4Q2026 Tax Rate Matrix",
+  "calculator_en": "https://cdljobs.now/calculators/ifta-fuel-tax-calculator",
+  "calculator_es": "https://cdljobs.now/es/calculadora-impuesto-ifta",
+  "all_calculators": "https://cdljobs.now/calculators",
+  "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "dieselRate": 0.31,
+      "surchargeRate": 0
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "dieselRate": 0.26,
+      "surchargeRate": 0
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "dieselRate": 0.285,
+      "surchargeRate": 0
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "dieselRate": 0.979,
+      "surchargeRate": 0
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "dieselRate": 0.335,
+      "surchargeRate": 0
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "dieselRate": 0.499,
+      "surchargeRate": 0
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "dieselRate": 0.22,
+      "surchargeRate": 0
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "dieselRate": 0.4097,
+      "surchargeRate": 0
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "dieselRate": 0.373,
+      "surchargeRate": 0
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "dieselRate": 0.32,
+      "surchargeRate": 0
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "dieselRate": 0.738,
+      "surchargeRate": 0
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "dieselRate": 0.63,
+      "surchargeRate": 0
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "dieselRate": 0.325,
+      "surchargeRate": 0
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "dieselRate": 0.26,
+      "surchargeRate": 0
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "dieselRate": 0.22,
+      "surchargeRate": 0.105,
+      "weightDistanceNote": "Also files separate KYU weight-distance tax (60,000+ lb)."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "dieselRate": 0.2,
+      "surchargeRate": 0
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "dieselRate": 0.312,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "dieselRate": 0.4745,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "dieselRate": 0.24,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "dieselRate": 0.524,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "dieselRate": 0.326,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "dieselRate": 0.24,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "dieselRate": 0.295,
+      "surchargeRate": 0
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "dieselRate": 0.2975,
+      "surchargeRate": 0
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "dieselRate": 0.318,
+      "surchargeRate": 0
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "dieselRate": 0.27,
+      "surchargeRate": 0
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "dieselRate": 0.222,
+      "surchargeRate": 0
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "dieselRate": 0.551,
+      "surchargeRate": 0
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "dieselRate": 0.21,
+      "surchargeRate": 0,
+      "weightDistanceNote": "Also files separate NM Weight Distance Tax (26,001+ lb)."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "dieselRate": 0.3805,
+      "surchargeRate": 0,
+      "weightDistanceNote": "Also files separate NY HUT highway use tax (18,001+ lb)."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "dieselRate": 0.41,
+      "surchargeRate": 0
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "dieselRate": 0.23,
+      "surchargeRate": 0
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "dieselRate": 0.47,
+      "surchargeRate": 0
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "dieselRate": 0.19,
+      "surchargeRate": 0
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "dieselRate": 0,
+      "surchargeRate": 0,
+      "weightDistanceNote": "Oregon charges weight-mile tax instead of IFTA diesel tax; still include OR miles in Fleet MPG."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "dieselRate": 0.741,
+      "surchargeRate": 0
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "dieselRate": 0.4,
+      "surchargeRate": 0
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "dieselRate": 0.28,
+      "surchargeRate": 0
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "dieselRate": 0.28,
+      "surchargeRate": 0
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "dieselRate": 0.27,
+      "surchargeRate": 0
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "dieselRate": 0.2,
+      "surchargeRate": 0
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "dieselRate": 0.379,
+      "surchargeRate": 0
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "dieselRate": 0.31,
+      "surchargeRate": 0
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "dieselRate": 0.336,
+      "surchargeRate": 0.143
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "dieselRate": 0.595,
+      "surchargeRate": 0
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "dieselRate": 0.357,
+      "surchargeRate": 0
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "dieselRate": 0.329,
+      "surchargeRate": 0
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "dieselRate": 0.24,
+      "surchargeRate": 0
+    }
+  ]
+}
