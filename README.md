@@ -9,6 +9,9 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **FMCSA HOS Split Sleeper Berth (7/3 & 8/2) & 70-Hour Recap Calculator (EN & ES):** https://cdljobs.now/calculators/hos-split-sleeper-calculator ([en espanol](https://cdljobs.now/es/calculadora-horas-de-servicio-hos))
 - **CAT Scale Axle Weight, Tandem Slide & Federal Bridge Formula B Calculator (EN & ES):** https://cdljobs.now/calculators/axle-weight-bridge-formula-calculator ([en espanol](https://cdljobs.now/es/calculadora-peso-ejes-camion))
 - **Q4 2026 US IFTA Quarterly Fuel Tax & Mileage Calculator (48 States + CSV, EN & ES):** https://cdljobs.now/calculators/ifta-fuel-tax-calculator ([en espanol](https://cdljobs.now/es/calculadora-impuesto-ifta))
+- **FMCSA DOT Physical & CDL Medical Card Eligibility Checker (EN & ES):** https://cdljobs.now/dot-physical-cdl-medical-card ([en espanol](https://cdljobs.now/es/examen-medico-dot))
+- **FMCSA 6-Step DOT SAP Return-to-Duty Readiness Checker & SAP-Friendly Carriers:** https://cdljobs.now/sap-friendly-cdl-jobs
+- **All Free CDL Truck Driver Calculators & Simulators Hub (EN & ES):** https://cdljobs.now/calculators ([en espanol](https://cdljobs.now/es/calculadoras)) | Q4 2026 IFTA 48-state dataset: [`data/ifta-us-diesel-rates-q4-2026.csv`](./data/ifta-us-diesel-rates-q4-2026.csv) & [`data/ifta-us-diesel-rates-q4-2026.json`](./data/ifta-us-diesel-rates-q4-2026.json)
 - **DOT English test: 22 officer questions and 18 road signs, with audio (EN + ES):** https://cdljobs.now/dot-english-test ([text in English, Spanish and Russian](./dot-english-test/README.md))
 - **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
