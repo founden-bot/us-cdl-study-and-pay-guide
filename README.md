@@ -5,6 +5,10 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **Live printable study cheat sheet (EN):** https://cdljobs.now/cdl-study-guide
 - **Guia imprimible en espanol (ES):** https://cdljobs.now/es/guia-estudio-cdl
 - **Free interactive CDL practice tests (no sign-up):** https://cdljobs.now/cdl-practice-test
+- **Interactive CDL In-Cab Air Brake Test Simulator (EN & ES):** https://cdljobs.now/cdl-air-brake-test-simulator ([en espanol](https://cdljobs.now/es/simulador-frenos-de-aire))
+- **FMCSA HOS Split Sleeper Berth (7/3 & 8/2) & 70-Hour Recap Calculator (EN & ES):** https://cdljobs.now/calculators/hos-split-sleeper-calculator ([en espanol](https://cdljobs.now/es/calculadora-horas-de-servicio-hos))
+- **CAT Scale Axle Weight, Tandem Slide & Federal Bridge Formula B Calculator (EN & ES):** https://cdljobs.now/calculators/axle-weight-bridge-formula-calculator ([en espanol](https://cdljobs.now/es/calculadora-peso-ejes-camion))
+- **Q4 2026 US IFTA Quarterly Fuel Tax & Mileage Calculator (48 States + CSV, EN & ES):** https://cdljobs.now/calculators/ifta-fuel-tax-calculator ([en espanol](https://cdljobs.now/es/calculadora-impuesto-ifta))
 - **DOT English test: 22 officer questions and 18 road signs, with audio (EN + ES):** https://cdljobs.now/dot-english-test ([text in English, Spanish and Russian](./dot-english-test/README.md))
 - **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
