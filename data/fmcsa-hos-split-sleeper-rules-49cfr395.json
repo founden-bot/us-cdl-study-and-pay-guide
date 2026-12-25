@@ -1,0 +1,45 @@
+{
+  "dataset": "FMCSA Property-Carrying Hours of Service (HOS) & Split Sleeper Rules (49 CFR Part 395)",
+  "license": "CC-BY-4.0",
+  "source": "49 CFR 395.1(g) & 395.3",
+  "interactive_calculator_en": "https://cdljobs.now/calculators/hos-split-sleeper-calculator",
+  "interactive_calculator_es": "https://cdljobs.now/es/calculadora-horas-de-servicio-hos",
+  "limits": {
+    "max_driving_hours": 11,
+    "driving_window_hours": 14,
+    "mandatory_break_after_driving_hours": 8,
+    "mandatory_break_minutes": 30,
+    "full_off_duty_reset_hours": 10,
+    "restart_off_duty_hours": 34,
+    "cycles": [
+      {
+        "name": "70-hour / 8-day",
+        "max_on_duty_hours": 70,
+        "rolling_days": 8
+      },
+      {
+        "name": "60-hour / 7-day",
+        "max_on_duty_hours": 60,
+        "rolling_days": 7
+      }
+    ],
+    "split_sleeper_berth_pairs": [
+      {
+        "pair": "8/2",
+        "long_period_min_hours": 8,
+        "long_period_status": "Sleeper Berth only",
+        "short_period_min_hours": 2,
+        "short_period_status": "Off-Duty or Sleeper Berth",
+        "neither_counts_against_14h": true
+      },
+      {
+        "pair": "7/3",
+        "long_period_min_hours": 7,
+        "long_period_status": "Sleeper Berth only",
+        "short_period_min_hours": 3,
+        "short_period_status": "Off-Duty or Sleeper Berth",
+        "neither_counts_against_14h": true
+      }
+    ]
+  }
+}
