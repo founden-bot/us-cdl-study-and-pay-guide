@@ -5,6 +5,7 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **Live printable study cheat sheet (EN):** https://cdljobs.now/cdl-study-guide
 - **Guia imprimible en espanol (ES):** https://cdljobs.now/es/guia-estudio-cdl
 - **Free interactive CDL practice tests (no sign-up):** https://cdljobs.now/cdl-practice-test
+- **DOT English test: 22 officer questions and 18 road signs, with audio (EN + ES):** https://cdljobs.now/dot-english-test ([text in English, Spanish and Russian](./dot-english-test/README.md))
 - **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
 - **Live US CDL posted pay dataset (JSON & CSV):** https://cdljobs.now/pay
