@@ -1,0 +1,62 @@
+{
+  "dataset": "FMCSA DOT Physical & Medical Examiner Certificate Thresholds (49 CFR 391.41)",
+  "license": "CC-BY-4.0",
+  "source": "49 CFR 391.41, 391.44 (MCSA-5871), 391.46 (MCSA-5870), FMCSA Medical Examiner Handbook",
+  "interactive_checker_en": "https://cdljobs.now/dot-physical-cdl-medical-card",
+  "interactive_checker_es": "https://cdljobs.now/es/examen-medico-dot",
+  "blood_pressure_stages": [
+    {
+      "stage": "Normal (no BP medication)",
+      "systolic_max": 139,
+      "diastolic_max": 89,
+      "max_certificate_months": 24
+    },
+    {
+      "stage": "Normal (with BP medication)",
+      "systolic_max": 139,
+      "diastolic_max": 89,
+      "max_certificate_months": 12
+    },
+    {
+      "stage": "Stage 1 Hypertension",
+      "systolic_range": "140-159",
+      "diastolic_range": "90-99",
+      "max_certificate_months": 12,
+      "recert_if_still_stage_1_months": 3
+    },
+    {
+      "stage": "Stage 2 Hypertension",
+      "systolic_range": "160-179",
+      "diastolic_range": "100-109",
+      "max_certificate_months": 3,
+      "note": "One-time 3-month temporary certificate to bring BP <=140/90"
+    },
+    {
+      "stage": "Stage 3 Hypertension",
+      "systolic_min": 180,
+      "diastolic_min": 110,
+      "max_certificate_months": 0,
+      "note": "Disqualified until BP reduced <=140/90, then max 6-month recertification"
+    }
+  ],
+  "vision_standard": {
+    "acuity_each_eye_and_both": "20/40",
+    "horizontal_field_degrees": 70,
+    "monocular_alternative_form": "MCSA-5871 (49 CFR 391.44, max 12 months)"
+  },
+  "hearing_standard": {
+    "forced_whisper_ft": 5,
+    "audiometry_avg_db_max": 40,
+    "freqs_hz": [
+      500,
+      1000,
+      2000
+    ]
+  },
+  "insulin_treated_diabetes": {
+    "required_form": "MCSA-5870 (49 CFR 391.46)",
+    "form_validity_days": 45,
+    "max_certificate_months": 12
+  },
+  "sap_return_to_duty_checker": "https://cdljobs.now/sap-friendly-cdl-jobs"
+}
