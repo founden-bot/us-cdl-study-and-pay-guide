@@ -71,3 +71,10 @@ Full machine-readable snapshot: [`data/cdl-pay-snapshot.json`](./data/cdl-pay-sn
 - Free iPhone & Android CDL Practice Test & Truck Jobs Apps (165 FMCSA questions, zero paywall): https://cdljobs.now/apps
 - CDLJobs.Now Weekly Podcast (English RSS): https://cdljobs.now/podcast (RSS: https://cdljobs.now/podcast.xml)
 - CDLJobs.Now Semanal Podcast (Spanish RSS): https://cdljobs.now/es/podcast (RSS: https://cdljobs.now/es/podcast.xml)
+
+## Open FMCSA & FHWA Commercial Driver Reference Datasets (CC-BY-4.0)
+
+- **Q4 2026 48-State US IFTA Diesel Fuel Tax Rates:** [`data/ifta-us-diesel-rates-q4-2026.csv`](./data/ifta-us-diesel-rates-q4-2026.csv) & [`data/ifta-us-diesel-rates-q4-2026.json`](./data/ifta-us-diesel-rates-q4-2026.json) | Live calculator: https://cdljobs.now/calculators/ifta-fuel-tax-calculator
+- **FHWA Federal Bridge Formula B Weight Table (4-60 ft, 2-7 Axles):** [`data/fhwa-bridge-formula-b-weights.csv`](./data/fhwa-bridge-formula-b-weights.csv) & [`data/fhwa-bridge-formula-b-weights.json`](./data/fhwa-bridge-formula-b-weights.json) | Live CAT Scale calculator: https://cdljobs.now/calculators/axle-weight-bridge-formula-calculator
+- **FMCSA 49 CFR 391.41 DOT Physical & Medical Card Thresholds:** [`data/fmcsa-dot-physical-thresholds-49cfr391-41.json`](./data/fmcsa-dot-physical-thresholds-49cfr391-41.json) | Live eligibility checker: https://cdljobs.now/dot-physical-cdl-medical-card
+- **FMCSA 49 CFR Part 395 HOS & 7/3 + 8/2 Split Sleeper Rules:** [`data/fmcsa-hos-split-sleeper-rules-49cfr395.json`](./data/fmcsa-hos-split-sleeper-rules-49cfr395.json) | Live HOS calculator: https://cdljobs.now/calculators/hos-split-sleeper-calculator
