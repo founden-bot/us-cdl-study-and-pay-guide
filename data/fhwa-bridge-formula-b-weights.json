@@ -14,175 +14,517 @@
   "two_tandem_36ft_exception_lbs": 68000,
   "rows": [
     {
-      "distance_ft": 4
+      "distance_ft": 4,
+      "axles_2_lbs": 34000,
+      "axles_3_lbs": 39000,
+      "axles_4_lbs": 44500,
+      "axles_5_lbs": 50500,
+      "axles_6_lbs": 56500,
+      "axles_7_lbs": 62500
     },
     {
-      "distance_ft": 5
+      "distance_ft": 5,
+      "axles_2_lbs": 34000,
+      "axles_3_lbs": 40000,
+      "axles_4_lbs": 45500,
+      "axles_5_lbs": 51000,
+      "axles_6_lbs": 57000,
+      "axles_7_lbs": 63000
     },
     {
-      "distance_ft": 6
+      "distance_ft": 6,
+      "axles_2_lbs": 34000,
+      "axles_3_lbs": 40500,
+      "axles_4_lbs": 46000,
+      "axles_5_lbs": 52000,
+      "axles_6_lbs": 57500,
+      "axles_7_lbs": 63500
     },
     {
-      "distance_ft": 7
+      "distance_ft": 7,
+      "axles_2_lbs": 34000,
+      "axles_3_lbs": 41500,
+      "axles_4_lbs": 46500,
+      "axles_5_lbs": 52500,
+      "axles_6_lbs": 58000,
+      "axles_7_lbs": 64000
     },
     {
-      "distance_ft": 8
+      "distance_ft": 8,
+      "axles_2_lbs": 34000,
+      "axles_3_lbs": 42000,
+      "axles_4_lbs": 47500,
+      "axles_5_lbs": 53000,
+      "axles_6_lbs": 59000,
+      "axles_7_lbs": 64500
     },
     {
-      "distance_ft": 9
+      "distance_ft": 9,
+      "axles_2_lbs": 39000,
+      "axles_3_lbs": 43000,
+      "axles_4_lbs": 48000,
+      "axles_5_lbs": 53500,
+      "axles_6_lbs": 59500,
+      "axles_7_lbs": 65500
     },
     {
-      "distance_ft": 10
+      "distance_ft": 10,
+      "axles_2_lbs": 40000,
+      "axles_3_lbs": 43500,
+      "axles_4_lbs": 48500,
+      "axles_5_lbs": 54500,
+      "axles_6_lbs": 60000,
+      "axles_7_lbs": 66000
     },
     {
-      "distance_ft": 11
+      "distance_ft": 11,
+      "axles_2_lbs": 41000,
+      "axles_3_lbs": 44500,
+      "axles_4_lbs": 49500,
+      "axles_5_lbs": 55000,
+      "axles_6_lbs": 60500,
+      "axles_7_lbs": 66500
     },
     {
-      "distance_ft": 12
+      "distance_ft": 12,
+      "axles_2_lbs": 42000,
+      "axles_3_lbs": 45000,
+      "axles_4_lbs": 50000,
+      "axles_5_lbs": 55500,
+      "axles_6_lbs": 61000,
+      "axles_7_lbs": 67000
     },
     {
-      "distance_ft": 13
+      "distance_ft": 13,
+      "axles_2_lbs": 43000,
+      "axles_3_lbs": 46000,
+      "axles_4_lbs": 50500,
+      "axles_5_lbs": 56000,
+      "axles_6_lbs": 62000,
+      "axles_7_lbs": 67500
     },
     {
-      "distance_ft": 14
+      "distance_ft": 14,
+      "axles_2_lbs": 44000,
+      "axles_3_lbs": 46500,
+      "axles_4_lbs": 51500,
+      "axles_5_lbs": 57000,
+      "axles_6_lbs": 62500,
+      "axles_7_lbs": 68000
     },
     {
-      "distance_ft": 15
+      "distance_ft": 15,
+      "axles_2_lbs": 45000,
+      "axles_3_lbs": 47500,
+      "axles_4_lbs": 52000,
+      "axles_5_lbs": 57500,
+      "axles_6_lbs": 63000,
+      "axles_7_lbs": 69000
     },
     {
-      "distance_ft": 16
+      "distance_ft": 16,
+      "axles_2_lbs": 46000,
+      "axles_3_lbs": 48000,
+      "axles_4_lbs": 52500,
+      "axles_5_lbs": 58000,
+      "axles_6_lbs": 63500,
+      "axles_7_lbs": 69500
     },
     {
-      "distance_ft": 17
+      "distance_ft": 17,
+      "axles_2_lbs": 47000,
+      "axles_3_lbs": 49000,
+      "axles_4_lbs": 53500,
+      "axles_5_lbs": 58500,
+      "axles_6_lbs": 64000,
+      "axles_7_lbs": 70000
     },
     {
-      "distance_ft": 18
+      "distance_ft": 18,
+      "axles_2_lbs": 48000,
+      "axles_3_lbs": 49500,
+      "axles_4_lbs": 54000,
+      "axles_5_lbs": 59500,
+      "axles_6_lbs": 65000,
+      "axles_7_lbs": 70500
     },
     {
-      "distance_ft": 19
+      "distance_ft": 19,
+      "axles_2_lbs": 49000,
+      "axles_3_lbs": 50500,
+      "axles_4_lbs": 54500,
+      "axles_5_lbs": 60000,
+      "axles_6_lbs": 65500,
+      "axles_7_lbs": 71000
     },
     {
-      "distance_ft": 20
+      "distance_ft": 20,
+      "axles_2_lbs": 50000,
+      "axles_3_lbs": 51000,
+      "axles_4_lbs": 55500,
+      "axles_5_lbs": 60500,
+      "axles_6_lbs": 66000,
+      "axles_7_lbs": 71500
     },
     {
-      "distance_ft": 21
+      "distance_ft": 21,
+      "axles_2_lbs": 51000,
+      "axles_3_lbs": 52000,
+      "axles_4_lbs": 56000,
+      "axles_5_lbs": 61000,
+      "axles_6_lbs": 66500,
+      "axles_7_lbs": 72500
     },
     {
-      "distance_ft": 22
+      "distance_ft": 22,
+      "axles_2_lbs": 52000,
+      "axles_3_lbs": 52500,
+      "axles_4_lbs": 56500,
+      "axles_5_lbs": 62000,
+      "axles_6_lbs": 67000,
+      "axles_7_lbs": 73000
     },
     {
-      "distance_ft": 23
+      "distance_ft": 23,
+      "axles_2_lbs": 53000,
+      "axles_3_lbs": 53500,
+      "axles_4_lbs": 57500,
+      "axles_5_lbs": 62500,
+      "axles_6_lbs": 68000,
+      "axles_7_lbs": 73500
     },
     {
-      "distance_ft": 24
+      "distance_ft": 24,
+      "axles_2_lbs": 54000,
+      "axles_3_lbs": 54000,
+      "axles_4_lbs": 58000,
+      "axles_5_lbs": 63000,
+      "axles_6_lbs": 68500,
+      "axles_7_lbs": 74000
     },
     {
-      "distance_ft": 25
+      "distance_ft": 25,
+      "axles_2_lbs": 55000,
+      "axles_3_lbs": 55000,
+      "axles_4_lbs": 58500,
+      "axles_5_lbs": 63500,
+      "axles_6_lbs": 69000,
+      "axles_7_lbs": 74500
     },
     {
-      "distance_ft": 26
+      "distance_ft": 26,
+      "axles_2_lbs": 56000,
+      "axles_3_lbs": 55500,
+      "axles_4_lbs": 59500,
+      "axles_5_lbs": 64500,
+      "axles_6_lbs": 69500,
+      "axles_7_lbs": 75000
     },
     {
-      "distance_ft": 27
+      "distance_ft": 27,
+      "axles_2_lbs": 57000,
+      "axles_3_lbs": 56500,
+      "axles_4_lbs": 60000,
+      "axles_5_lbs": 65000,
+      "axles_6_lbs": 70000,
+      "axles_7_lbs": 76000
     },
     {
-      "distance_ft": 28
+      "distance_ft": 28,
+      "axles_2_lbs": 58000,
+      "axles_3_lbs": 57000,
+      "axles_4_lbs": 60500,
+      "axles_5_lbs": 65500,
+      "axles_6_lbs": 71000,
+      "axles_7_lbs": 76500
     },
     {
-      "distance_ft": 29
+      "distance_ft": 29,
+      "axles_2_lbs": 59000,
+      "axles_3_lbs": 58000,
+      "axles_4_lbs": 61500,
+      "axles_5_lbs": 66000,
+      "axles_6_lbs": 71500,
+      "axles_7_lbs": 77000
     },
     {
-      "distance_ft": 30
+      "distance_ft": 30,
+      "axles_2_lbs": 60000,
+      "axles_3_lbs": 58500,
+      "axles_4_lbs": 62000,
+      "axles_5_lbs": 67000,
+      "axles_6_lbs": 72000,
+      "axles_7_lbs": 77500
     },
     {
-      "distance_ft": 31
+      "distance_ft": 31,
+      "axles_2_lbs": 61000,
+      "axles_3_lbs": 59500,
+      "axles_4_lbs": 62500,
+      "axles_5_lbs": 67500,
+      "axles_6_lbs": 72500,
+      "axles_7_lbs": 78000
     },
     {
-      "distance_ft": 32
+      "distance_ft": 32,
+      "axles_2_lbs": 62000,
+      "axles_3_lbs": 60000,
+      "axles_4_lbs": 63500,
+      "axles_5_lbs": 68000,
+      "axles_6_lbs": 73000,
+      "axles_7_lbs": 78500
     },
     {
-      "distance_ft": 33
+      "distance_ft": 33,
+      "axles_2_lbs": 63000,
+      "axles_3_lbs": 61000,
+      "axles_4_lbs": 64000,
+      "axles_5_lbs": 68500,
+      "axles_6_lbs": 74000,
+      "axles_7_lbs": 79500
     },
     {
-      "distance_ft": 34
+      "distance_ft": 34,
+      "axles_2_lbs": 64000,
+      "axles_3_lbs": 61500,
+      "axles_4_lbs": 64500,
+      "axles_5_lbs": 69500,
+      "axles_6_lbs": 74500,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 35
+      "distance_ft": 35,
+      "axles_2_lbs": 65000,
+      "axles_3_lbs": 62500,
+      "axles_4_lbs": 65500,
+      "axles_5_lbs": 70000,
+      "axles_6_lbs": 75000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 36
+      "distance_ft": 36,
+      "axles_2_lbs": 66000,
+      "axles_3_lbs": 63000,
+      "axles_4_lbs": 68000,
+      "axles_5_lbs": 70500,
+      "axles_6_lbs": 75500,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 37
+      "distance_ft": 37,
+      "axles_2_lbs": 67000,
+      "axles_3_lbs": 64000,
+      "axles_4_lbs": 68000,
+      "axles_5_lbs": 71000,
+      "axles_6_lbs": 76000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 38
+      "distance_ft": 38,
+      "axles_2_lbs": 68000,
+      "axles_3_lbs": 64500,
+      "axles_4_lbs": 68000,
+      "axles_5_lbs": 72000,
+      "axles_6_lbs": 77000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 39
+      "distance_ft": 39,
+      "axles_2_lbs": 69000,
+      "axles_3_lbs": 65500,
+      "axles_4_lbs": 68000,
+      "axles_5_lbs": 72500,
+      "axles_6_lbs": 77500,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 40
+      "distance_ft": 40,
+      "axles_2_lbs": 70000,
+      "axles_3_lbs": 66000,
+      "axles_4_lbs": 68500,
+      "axles_5_lbs": 73000,
+      "axles_6_lbs": 78000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 41
+      "distance_ft": 41,
+      "axles_2_lbs": 71000,
+      "axles_3_lbs": 67000,
+      "axles_4_lbs": 69500,
+      "axles_5_lbs": 73500,
+      "axles_6_lbs": 78500,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 42
+      "distance_ft": 42,
+      "axles_2_lbs": 72000,
+      "axles_3_lbs": 67500,
+      "axles_4_lbs": 70000,
+      "axles_5_lbs": 74500,
+      "axles_6_lbs": 79000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 43
+      "distance_ft": 43,
+      "axles_2_lbs": 73000,
+      "axles_3_lbs": 68500,
+      "axles_4_lbs": 70500,
+      "axles_5_lbs": 75000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 44
+      "distance_ft": 44,
+      "axles_2_lbs": 74000,
+      "axles_3_lbs": 69000,
+      "axles_4_lbs": 71500,
+      "axles_5_lbs": 75500,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 45
+      "distance_ft": 45,
+      "axles_2_lbs": 75000,
+      "axles_3_lbs": 70000,
+      "axles_4_lbs": 72000,
+      "axles_5_lbs": 76000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 46
+      "distance_ft": 46,
+      "axles_2_lbs": 76000,
+      "axles_3_lbs": 70500,
+      "axles_4_lbs": 72500,
+      "axles_5_lbs": 77000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 47
+      "distance_ft": 47,
+      "axles_2_lbs": 77000,
+      "axles_3_lbs": 71500,
+      "axles_4_lbs": 73500,
+      "axles_5_lbs": 77500,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 48
+      "distance_ft": 48,
+      "axles_2_lbs": 78000,
+      "axles_3_lbs": 72000,
+      "axles_4_lbs": 74000,
+      "axles_5_lbs": 78000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 49
+      "distance_ft": 49,
+      "axles_2_lbs": 79000,
+      "axles_3_lbs": 73000,
+      "axles_4_lbs": 74500,
+      "axles_5_lbs": 78500,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 50
+      "distance_ft": 50,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 73500,
+      "axles_4_lbs": 75500,
+      "axles_5_lbs": 79500,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 51
+      "distance_ft": 51,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 74500,
+      "axles_4_lbs": 76000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 52
+      "distance_ft": 52,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 75000,
+      "axles_4_lbs": 76500,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 53
+      "distance_ft": 53,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 76000,
+      "axles_4_lbs": 77500,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 54
+      "distance_ft": 54,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 76500,
+      "axles_4_lbs": 78000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 55
+      "distance_ft": 55,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 77500,
+      "axles_4_lbs": 78500,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 56
+      "distance_ft": 56,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 78000,
+      "axles_4_lbs": 79500,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 57
+      "distance_ft": 57,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 79000,
+      "axles_4_lbs": 80000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 58
+      "distance_ft": 58,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 79500,
+      "axles_4_lbs": 80000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 59
+      "distance_ft": 59,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 80000,
+      "axles_4_lbs": 80000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     },
     {
-      "distance_ft": 60
+      "distance_ft": 60,
+      "axles_2_lbs": 80000,
+      "axles_3_lbs": 80000,
+      "axles_4_lbs": 80000,
+      "axles_5_lbs": 80000,
+      "axles_6_lbs": 80000,
+      "axles_7_lbs": 80000
     }
   ]
 }
