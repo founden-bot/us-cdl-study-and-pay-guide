@@ -20,6 +20,8 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
 - **Live US CDL posted pay dataset (JSON & CSV):** https://cdljobs.now/pay
+- **January 2027 US CDL Home-Daily & Class A vs Class B 50-State Pay Index (14,951 Live Openings, 74.7% Pay Stated):** [HTML & CSV Report](https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/19-jan-2027-home-daily-class-ab-50-state-cdl-pay-index.html) | Open Dataset on [Zenodo](https://zenodo.org/records/25644121) (`DOI 10.5281/zenodo.25644121`, CC-BY-4.0)
+- **Public Read-Only MCP Server & A2A Agent (No API Key):** MCP Streamable HTTP `https://cdljobs.now/api/mcp` (`now.cdljobs/mcp` v1.8.0) | A2A JSON-RPC `https://cdljobs.now/api/a2a` (Agent Card: `https://cdljobs.now/.well-known/agent-card.json`)
 - **Veteran CDL jobs & FMCSA 49 CFR 383.77 military waiver:** https://cdljobs.now/veteran-cdl-jobs
 - **Hotshot CDL jobs & owner-operator startup stack:** https://cdljobs.now/hotshot-cdl-jobs
 
