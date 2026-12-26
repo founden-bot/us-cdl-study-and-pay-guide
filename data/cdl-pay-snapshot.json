@@ -4,8 +4,8 @@
   "source": "https://cdljobs.now/pay",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "measurement_technique": "Worked out from the hourly rates in carriers' and fleets' own job postings, checked several times a day",
-  "updated": "2026-12-23T23:08:22.238423+00:00",
-  "temporal_coverage": "2026-12-23",
+  "updated": "2026-12-26T01:07:40.29414+00:00",
+  "temporal_coverage": "2026-12-26",
   "pay_by_work_type": [
     {
       "slug": "otr",
@@ -15,10 +15,10 @@
       "median": 35,
       "typical_low": 30,
       "typical_high": 45,
-      "rate_samples": 40,
-      "platforms": 12,
-      "open_total": 1330,
-      "unpriced": 1232
+      "rate_samples": 51,
+      "platforms": 17,
+      "open_total": 1392,
+      "unpriced": 1283
     },
     {
       "slug": "regional",
@@ -28,10 +28,10 @@
       "median": 30,
       "typical_low": 30,
       "typical_high": 40,
-      "rate_samples": 36,
-      "platforms": 8,
-      "open_total": 1936,
-      "unpriced": 1892
+      "rate_samples": 47,
+      "platforms": 11,
+      "open_total": 1696,
+      "unpriced": 1639
     },
     {
       "slug": "local",
@@ -41,10 +41,10 @@
       "median": 30,
       "typical_low": 25,
       "typical_high": 35,
-      "rate_samples": 1148,
-      "platforms": 67,
-      "open_total": 4276,
-      "unpriced": 2507
+      "rate_samples": 1260,
+      "platforms": 91,
+      "open_total": 4504,
+      "unpriced": 2621
     },
     {
       "slug": "class-b",
@@ -54,10 +54,10 @@
       "median": 25,
       "typical_low": 25,
       "typical_high": 35,
-      "rate_samples": 1021,
-      "platforms": 37,
-      "open_total": 2185,
-      "unpriced": 849
+      "rate_samples": 1087,
+      "platforms": 53,
+      "open_total": 2294,
+      "unpriced": 893
     },
     {
       "slug": "cdl-training",
@@ -67,10 +67,10 @@
       "median": 25,
       "typical_low": 25,
       "typical_high": 30,
-      "rate_samples": 164,
-      "platforms": 18,
-      "open_total": 520,
-      "unpriced": 254
+      "rate_samples": 175,
+      "platforms": 21,
+      "open_total": 552,
+      "unpriced": 270
     }
   ]
 }
