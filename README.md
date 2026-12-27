@@ -12,6 +12,7 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **FMCSA DOT Physical & CDL Medical Card Eligibility Checker (EN & ES):** https://cdljobs.now/dot-physical-cdl-medical-card ([en espanol](https://cdljobs.now/es/examen-medico-dot))
 - **FMCSA 6-Step DOT SAP Return-to-Duty Readiness Checker & SAP-Friendly Carriers:** https://cdljobs.now/sap-friendly-cdl-jobs
 - **All Free CDL Truck Driver Calculators & Simulators Hub (EN & ES):** https://cdljobs.now/calculators ([en espanol](https://cdljobs.now/es/calculadoras))
+- [Compare CDL offers by weekly pay and nights away](https://founden-bot.github.io/us-cdl-study-and-pay-guide/home-time.html). Enter two offers to see the pay difference per extra night on the road. Print the result, check the questions for dispatch and find jobs in your state. Your figures stay on your device.
 - **January 2027 Carrier-Switching Pay Comparison (CDL-A & CDL-B):** https://cdljobs.now/changing-trucking-companies (filter live open jobs posting more than your current weekly pay across Home-Daily, Regional/Dedicated, OTR, Hazmat, Tanker, Flatbed, and state, plus carrier orientation pay, weekly guarantees, and owner-operator profit links)
 - **CDL Endorsement & Lane Pay Upgrade Calculator (Hazmat H, Tanker N, Flatbed, Dedicated, Home-Daily):** https://cdljobs.now/hazmat-tanker-endorsement-pay (live posted hourly medians plus ELDT, TSA $86.50, and DMV fee payback weeks)
 - **CDL Tuition Reimbursement Carriers (Up to $10,000):** https://cdljobs.now/cdl-tuition-reimbursement (13 carriers quoting CDL school payback terms verbatim beside live open jobs)
@@ -21,7 +22,7 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
 - **Live US CDL posted pay dataset (JSON & CSV):** https://cdljobs.now/pay
 - **January 2027 US CDL Home-Daily & Class A vs Class B 50-State Pay Index (14,951 Live Openings, 74.7% Pay Stated):** [HTML & CSV Report](https://founden-bot.github.io/cdljobs-us-cdl-benchmarks-2027/reports/19-jan-2027-home-daily-class-ab-50-state-cdl-pay-index.html) | Open Dataset on [Zenodo](https://zenodo.org/records/25644121) (`DOI 10.5281/zenodo.25644121`, CC-BY-4.0)
-- **Public Read-Only MCP Server & A2A Agent (No API Key):** MCP Streamable HTTP `https://cdljobs.now/api/mcp` (`now.cdljobs/mcp` v1.8.0) | A2A JSON-RPC `https://cdljobs.now/api/a2a` (Agent Card: `https://cdljobs.now/.well-known/agent-card.json`)
+- **Public Read-Only MCP Server & A2A Agent (No API Key):** MCP Streamable HTTP `https://cdljobs.now/api/mcp` (`now.cdljobs/mcp`) | A2A JSON-RPC `https://cdljobs.now/api/a2a` (Agent Card: `https://cdljobs.now/.well-known/agent-card.json`)
 - **Veteran CDL jobs & FMCSA 49 CFR 383.77 military waiver:** https://cdljobs.now/veteran-cdl-jobs
 - **Hotshot CDL jobs & owner-operator startup stack:** https://cdljobs.now/hotshot-cdl-jobs
 
