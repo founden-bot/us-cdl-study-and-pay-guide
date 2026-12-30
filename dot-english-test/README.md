@@ -3,6 +3,7 @@
 What a DOT officer can ask a truck driver in English at a roadside inspection, with an answer to each, and what 18 road signs mean. English, Spanish and Russian. Free to print and use in a class (CC-BY-4.0, credit CDLJobs.Now).
 
 - **Practice with audio, no account:** https://cdljobs.now/dot-english-test
+- **100 questions, from the scale to the end of the inspection:** [100-questions.md](100-questions.md)
 - **Con ayuda en español:** https://cdljobs.now/es/ingles-para-camioneros
 - **Printable sheet (PDF, English and Spanish):** https://cdljobs.now/downloads/dot-english-questions-and-signs.pdf
 
