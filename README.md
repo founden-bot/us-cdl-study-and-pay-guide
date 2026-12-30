@@ -17,7 +17,9 @@ Free, open-access Commercial Driver's License (CDL) study checklists (English & 
 - **CDL Endorsement & Lane Pay Upgrade Calculator (Hazmat H, Tanker N, Flatbed, Dedicated, Home-Daily):** https://cdljobs.now/hazmat-tanker-endorsement-pay (live posted hourly medians plus ELDT, TSA $86.50, and DMV fee payback weeks)
 - **CDL Tuition Reimbursement Carriers (Up to $10,000):** https://cdljobs.now/cdl-tuition-reimbursement (13 carriers quoting CDL school payback terms verbatim beside live open jobs)
 - **Owner-Operator Break-Even CPM & Profit Calculator:** https://cdljobs.now/calculators/owner-operator-profit-calculator ([startup tools & filings](https://cdljobs.now/owner-operator-tools)) | Q4 2026 IFTA 48-state dataset: [`data/ifta-us-diesel-rates-q4-2026.csv`](./data/ifta-us-diesel-rates-q4-2026.csv) & [`data/ifta-us-diesel-rates-q4-2026.json`](./data/ifta-us-diesel-rates-q4-2026.json)
+- **100 DOT officer questions with a good answer to each, with audio for the truck (EN + ES):** https://cdljobs.now/dot-english-test/100-questions ([en español](https://cdljobs.now/es/ingles-para-camioneros/100-preguntas-dot), [text](./dot-english-test/100-questions.md))
 - **DOT English test: 22 officer questions and 18 road signs, with audio (EN + ES):** https://cdljobs.now/dot-english-test ([text in English, Spanish and Russian](./dot-english-test/README.md))
+- **Drivers put out of service for English, by state (FMCSA inspection data, CSV):** https://cdljobs.now/dot-english-test/violations/by-state
 - **Federal CDL requirements (49 CFR 380/383/391):** https://cdljobs.now/cdl-driver-requirements
 - **Online FMCSA ELDT courses compared:** https://cdljobs.now/best-online-eldt-courses
 - **Live US CDL posted pay dataset (JSON & CSV):** https://cdljobs.now/pay
