@@ -1,3 +1,15 @@
+## January 2027 Interactive Simulators, DOT English Prep & Live CDL Pay
+
+Updated **2 January 2027** by [CDLJobs.Now](https://cdljobs.now):
+
+- **Interactive In-Cab Air Brake Test Simulator (free, no login):** [English](https://cdljobs.now/cdl-air-brake-test-simulator) | [Espanol](https://cdljobs.now/es/simulador-frenos-de-aire)
+- **Free CDL Written Exam Practice Tests (all 50 states, General Knowledge, Air Brakes, Combination, HazMat, Tanker):** [English](https://cdljobs.now/cdl-practice-test) | [Espanol](https://cdljobs.now/es/examen-practica-cdl)
+- **FMCSA DOT Physical & Medical Card Eligibility Checker (49 CFR 391.41):** [English](https://cdljobs.now/dot-physical-cdl-medical-card) | [Espanol](https://cdljobs.now/es/examen-medico-dot)
+- **Live January 2027 Direct-Apply CDL Jobs & Paid Training:** [CDL Jobs by Route](https://cdljobs.now/cdl-jobs-by-route) | [Paid CDL Training](https://cdljobs.now/paid-cdl-training) | [Trabajos CDL en California](https://cdljobs.now/es/trabajos-cdl/california) | [Trabajos CDL en Texas](https://cdljobs.now/es/trabajos-cdl/texas)
+- **AI Assistant / Developer Access:** Remote MCP server (`v1.11.0`, 11 tools) at `https://cdljobs.now/api/mcp` and OpenAPI 3.1 spec at `https://cdljobs.now/openapi.json`.
+
+---
+
 # US CDL Study Guide & Posted Pay Benchmarks (2026/2027)
 
 Free, open-access Commercial Driver's License (CDL) study checklists (English & Spanish) and live US CDL posted hourly pay benchmarks maintained by [CDLJobs.Now](https://cdljobs.now).
